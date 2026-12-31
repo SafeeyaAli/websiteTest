@@ -1,0 +1,35 @@
+body {
+    background-color: #200000;
+    font-family: Arial, sans-serif;
+    margin: 0;}
+
+header{
+    font-size: 35px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: left;
+    padding: 20px;
+    color: #fdeaff;
+}
+div{
+    float: left;
+    padding: 20px; 
+    text-align: left;
+    min-width: 400px;
+    max-width: 400px;
+    color: #fdeaff;
+}
+footer{
+    font-size: 15px;
+    font-family: "Georgia";
+    text-align: left;
+    right: 0;
+    bottom: 0;
+    position: fixed;
+    padding: 20px;
+    color: #fdeaff;
+}
+
+.textWrap{
+    max-width: 400px;
+    padding: 10px;
+}
